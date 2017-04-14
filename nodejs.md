@@ -1,1 +1,1 @@
-CentOS7で最新のNode.jsをインストールする方法
+[CentOS7で最新のNode.jsをインストールする方法](https://github.com/linxy49/commands/wiki/CentOS7%E3%81%A7%E6%9C%80%E6%96%B0%E3%81%AENode.js%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
