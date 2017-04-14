@@ -1,1 +1,1 @@
-OpneJDK環境構築
+* [OpneJDK環境構築](https://github.com/linxy49/commands/wiki/CentOS7%E3%81%A7Java%E7%92%B0%E5%A2%83(OpenJDK)%E3%82%92%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B)
