@@ -1,2 +1,2 @@
-# Linux Commands
+# Linux
 
