@@ -10,4 +10,4 @@
 * [Node.js](https://github.com/linxy49/commands/wiki/nodejs)<br>
 
 ### Mac
-* [Java](https://github.com/linxy49/commands/wiki/mac)<br>
+* [Mac](https://github.com/linxy49/commands/wiki/mac)<br>
